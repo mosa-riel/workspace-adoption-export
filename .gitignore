@@ -1,0 +1,10 @@
+# Built binary
+/workspace-adoption-export
+/workspace-adoption-export.exe
+
+# Output
+*.csv
+
+# Service-account keys — never commit these
+*.json
+!*/testdata/*.json
